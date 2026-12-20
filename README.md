@@ -5,13 +5,15 @@
 The question after Theorem 1.6 in Penev, Stein and Trujillo-Negrete, arXiv:2608.00825v1, Section 1, p. 3, has a negative answer for every even q >= 4. For each even q >= 2 and 0 < alpha < 1 we construct strongly connected bipartite digraphs of order n and directed girth greater than alpha times n in which the minimum q-kernel size exceeds both n/(q+1) and Spiro's cycle-length bound by a linear term. Forward arcs between paths and later hubs give an exact count.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25432021](https://doi.org/10.5281/zenodo.25432021)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25432020](https://doi.org/10.5281/zenodo.25432020)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [penev-stein-trujillo-negrete-even-q-kernel](https://mathesis-omega-research.apps.chrono-ai.fun/papers/penev-stein-trujillo-negrete-even-q-kernel?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/penev-stein-trujillo-negrete-even-q-kernel?version=2
+Haobo Ma, Wenlin Zhang (2026). Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete. Mathesis, version 2. https://doi.org/10.5281/zenodo.25432021
 
 ## Statement progress
 
