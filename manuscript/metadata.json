@@ -1,0 +1,23 @@
+{
+  "id": "penev-stein-trujillo-negrete-even-q-kernel",
+  "revision": 2,
+  "problem_ids": [
+    "penev-stein-trujillo-negrete-2026-even-q-kernel"
+  ],
+  "topic": "The even-radius extension asked immediately after Theorem 1.6 of Small q-kernels in digraphs",
+  "title": "Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "The question after Theorem 1.6 in Penev, Stein and Trujillo-Negrete, arXiv:2608.00825v1, Section 1, p. 3, has a negative answer for every even q >= 4. For each even q >= 2 and 0 < alpha < 1 we construct strongly connected bipartite digraphs of order n and directed girth greater than alpha times n in which the minimum q-kernel size exceeds both n/(q+1) and Spiro's cycle-length bound by a linear term. Forward arcs between paths and later hubs give an exact count.",
+  "summary": "Theorem 1 and Corollaries 2 and 3 give written proofs for the strongly connected family and its limiting densities. Proposition 4 includes the 29-vertex graph. The Lean declaration proves the universal bound false via its seven-center lower bound at radius four. The displayed kernel attains seven. Python checks finite cases of both families.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean"
+}

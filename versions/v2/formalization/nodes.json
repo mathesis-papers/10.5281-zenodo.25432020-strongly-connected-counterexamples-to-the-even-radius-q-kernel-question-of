@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:penev-stein-trujillo-negrete-even-q-kernel:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean"
+      },
+      "lineage": "collected:penev-stein-trujillo-negrete-even-q-kernel:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "penev-stein-trujillo-negrete-even-q-kernel",
+      "scope": "in_scope",
+      "statement": "The digraph $D$ is strongly connected and bipartite, with\n\\begin{align*}\n n&=r+s+(rm+s)(2q+1),\\\\\n g(D)&=q+2+(s+1)(2q+2),\\\\\n \\kappa_q(D)&=2(rm+s)-m+1.\n\\end{align*}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete",
+      "toolchain": null,
+      "version": 2,
+      "work": "penev-stein-trujillo-negrete-even-q-kernel"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:penev-stein-trujillo-negrete-even-q-kernel:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean"
+      },
+      "lineage": "collected:penev-stein-trujillo-negrete-even-q-kernel:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "penev-stein-trujillo-negrete-even-q-kernel",
+      "scope": "in_scope",
+      "statement": "For each fixed even $q\\ge2$ and each $0<\\alpha<1$, there are arbitrarily\nlarge strongly connected bipartite digraphs with $g(D)>\\alpha n$ and\n\\[\n \\kappa_q(D)-n\\max_{\\ell\\in L(D)}\n       \\frac{\\lceil\\ell/(q+1)\\rceil}{\\ell}\\ \\ge\\ c n\n\\]\nfor some $c=c(q,\\alpha)>0$. The same holds with the subtracted term\nreplaced by $n/(q+1)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete",
+      "toolchain": null,
+      "version": 2,
+      "work": "penev-stein-trujillo-negrete-even-q-kernel"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:penev-stein-trujillo-negrete-even-q-kernel:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean"
+      },
+      "lineage": "collected:penev-stein-trujillo-negrete-even-q-kernel:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "penev-stein-trujillo-negrete-even-q-kernel",
+      "scope": "in_scope",
+      "statement": "For every fixed even $q\\ge2$ there are strongly connected bipartite\ndigraphs of directed girth tending to infinity with\n$\\kappa_q(D)/n\\to 2/(2q+1)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete",
+      "toolchain": null,
+      "version": 2,
+      "work": "penev-stein-trujillo-negrete-even-q-kernel"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:penev-stein-trujillo-negrete-even-q-kernel:2:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean"
+      },
+      "lineage": "collected:penev-stein-trujillo-negrete-even-q-kernel:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "penev-stein-trujillo-negrete-even-q-kernel",
+      "scope": "in_scope",
+      "statement": "The digraph $F$ is source-free and bipartite with an out-branching, and\n\\[\n |V(F)|=2q+3+m(2q+1),\\qquad\n \\kappa_q(F)=3+2m=\\frac{|V(F)|}{q+1}+1+\\frac{m-1}{q+1}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete",
+      "toolchain": null,
+      "version": 2,
+      "work": "penev-stein-trujillo-negrete-even-q-kernel"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 60974,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "465fcaf796fc709d9a3efd8e719d5ab11204cbb48079b6500e6f7cdc35bbc2c9",
+      "sha256": "465fcaf796fc709d9a3efd8e719d5ab11204cbb48079b6500e6f7cdc35bbc2c9"
+    },
+    "source": {
+      "bytes": 10233,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "d1b3d5209bf415763d2332c55ccadd96e869664d23a57b9712f2f5d5bdfea75f",
+      "sha256": "d1b3d5209bf415763d2332c55ccadd96e869664d23a57b9712f2f5d5bdfea75f"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The question after Theorem 1.6 in Penev, Stein and Trujillo-Negrete, arXiv:2608.00825v1, Section 1, p. 3, has a negative answer for every even q >= 4. For each even q >= 2 and 0 < alpha < 1 we construct strongly connected bipartite digraphs of order n and directed girth greater than alpha times n in which the minimum q-kernel size exceeds both n/(q+1) and Spiro's cycle-length bound by a linear term. Forward arcs between paths and later hubs give an exact count.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 60974,
+      "sha256": "465fcaf796fc709d9a3efd8e719d5ab11204cbb48079b6500e6f7cdc35bbc2c9",
+      "url": "/api/v1/collected-papers/penev-stein-trujillo-negrete-even-q-kernel/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T23:02:55.573979077Z",
+    "record": "penev-stein-trujillo-negrete-even-q-kernel",
+    "repository_name": "10.5281-zenodo.25432020-strongly-connected-counterexamples-to-the-even-radius-q-kernel-question-of",
+    "source": {
+      "bytes": 10233,
+      "sha256": "d1b3d5209bf415763d2332c55ccadd96e869664d23a57b9712f2f5d5bdfea75f",
+      "url": "/api/v1/collected-papers/penev-stein-trujillo-negrete-even-q-kernel/files/source?version=2"
+    },
+    "title": "Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T23:02:55.573979077Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "penev-stein-trujillo-negrete-even-q-kernel"
+  }
+}

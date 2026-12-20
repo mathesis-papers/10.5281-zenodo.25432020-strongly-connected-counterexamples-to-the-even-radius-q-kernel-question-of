@@ -1,0 +1,257 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Strongly connected counterexamples to the even-radius q-kernel question of Penev, Stein and Trujillo-Negrete},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Bipartite digraphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Strongly connected counterexamples to the even-radius
+$q$-kernel question of Penev, Stein and Trujillo-Negrete}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\
+\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the question of Penev, Stein and Trujillo-Negrete
+(arXiv:2608.00825v1, Section~1, p.~3, after Theorem~1.6) negatively
+for every even $q\ge4$ by joining directed paths through a sequence of hubs.
+For each even $q\ge2$ we construct strongly connected bipartite digraphs
+on $n$ vertices in which the directed girth and the excess of the minimum
+$q$-kernel size over $n/(q+1)$ both grow linearly in $n$.
+Arcs to later hubs limit the number of paths on which one internal vertex
+suffices. We determine the minimum exactly and obtain counterexamples
+to Spiro's cycle-length bound in the same class.
+\end{abstract}
+
+\section{The question}
+A $q$-kernel is an independent vertex set from which every vertex is
+reachable by a directed path of at most $q$ arcs, allowing length zero.
+Penev, Stein and Trujillo-Negrete~\cite[Theorem~1.6, p.~2]{PST} proved
+that a source-free bipartite digraph on $n$ vertices with an out-branching
+has a $q$-kernel of size at most $n/(q+1)+1$ for odd $q\ge3$.
+They write on p.~3, \emph{We do not know whether Theorem~1.6 also holds if
+$q$ is even.} For even radii the bound fails with any additive constant
+depending only on $q$, already for strongly connected bipartite digraphs.
+
+We use finite loopless digraphs, allowing opposite arcs. Independence
+excludes arcs in either direction within the set. Bipartiteness refers to
+the underlying graph. A source-free digraph has positive indegree at every
+vertex. An out-branching is a spanning tree directed away from its root.
+Write $\kappa_q(D)$ for the minimum size of a $q$-kernel when one exists,
+$L(D)$ for the set of directed cycle lengths and $g(D)=\min L(D)$ for
+the directed girth when there is a cycle.
+
+Spiro~\cite[p.~28]{S} suggested cycles sharing a vertex for the strongly
+connected problem. Penev, Stein and Trujillo-Negrete~\cite[Sections~3--4]{PST}
+obtained large directed girth in nonbipartite examples and a linear gap
+for bipartite examples with several source components. Zheng et al.\
+\cite[Appendix~C.13, Fig.~14 and Remark~C.13.5]{Z} force a hub out of every
+$q$-kernel. Both of their examples contain a triangle in the underlying
+graph, since two consecutive vertices send arcs to the hub.
+We allow hubs to be selected and limit how many paths benefit from this choice.
+
+\section{Paths between successive hubs}
+Fix even $q\ge2$ and integers $r\ge2$, $m\ge1$, $s\ge0$.
+Arrange distinct vertices $h_1,\ldots,h_{r+s}$ in cyclic order, with
+$h_{r+s+1}=h_1$. From $h_i$ to $h_{i+1}$ draw $m$ paths if $i\le r$
+and one path otherwise. Each has the form
+\[
+ h_i\to x_1\to\cdots\to x_q\to x_{q+1}\to
+ x_{q+2}\to\cdots\to x_{2q+1}\to h_{i+1}.
+\]
+The labels $x_j$ are local to the path. All internal vertices are distinct.
+On every path starting at $h_i$ with $i\le r$, add the arcs
+\[
+                x_{q+1}\to h_j\qquad(i<j\le r).
+\]
+These are all the arcs of $D=D(q,r,m,s)$.
+
+\begin{theorem}\label{main}
+The digraph $D$ is strongly connected and bipartite, with
+\begin{align*}
+ n&=r+s+(rm+s)(2q+1),\\
+ g(D)&=q+2+(s+1)(2q+2),\\
+ \kappa_q(D)&=2(rm+s)-m+1.
+\end{align*}
+\end{theorem}
+\begin{proof}
+There are $rm+s$ paths. Following successive paths gives access to every
+hub and hence every vertex from any starting point. Give all hubs the
+same colour and alternate along each path. Its length is even and the
+extra arcs start at odd depth $q+1$, so the colouring works for every arc.
+
+Every directed cycle meets a hub. Between hubs the index increases until
+the return to $h_1$. Thus every cycle goes from $h_1$ to $h_r$ and then
+takes $s+1$ full paths back to $h_1$. The first part costs at least $q+2$
+arcs, attained by taking the extra arc from a first path to $h_r$.
+
+Let $Q$ be a $q$-kernel. Write $B(v)$ for the vertices reaching $v$
+within $q$ arcs. Each internal vertex has its displayed predecessor as
+its only in-neighbour. Tracing back $q$ steps on any one path gives
+\[
+\begin{aligned}
+ B(x_q)&=\{h_i,x_1,\ldots,x_q\},\\
+ B(x_{q+1})&=\{x_1,\ldots,x_{q+1}\},\\
+ B(x_{2q+1})&=\{x_{q+1},\ldots,x_{2q+1}\}.
+\end{aligned}
+\]
+The last two sets must both meet $Q$. If just one internal vertex is
+selected, it must therefore be $x_{q+1}$, and the first set then forces
+$h_i\in Q$. Call such a path exceptional.
+
+Among $h_1,\ldots,h_r$, only the last selected hub can start an
+exceptional path. Indeed, its middle vertex would otherwise send an arc
+to a later selected hub, violating independence. Thus the first $rm$
+paths and their starting hubs contribute at least $2rm-m+1$ vertices
+of $Q$. If none of those hubs is selected, the contribution is at least
+$2rm$. Each of the remaining $s$ paths contributes at least two when
+counted together with its starting hub. These counts are disjoint.
+
+To attain the bound, select $h_{r-1}$ and the middle vertex $x_{q+1}$
+of each path starting there. On every other path select $x_1$ and
+$x_{q+2}$. On the first group the hub reaches through $x_q$ and the
+middle vertex reaches through $x_{2q+1}$. On every other path the two
+selected vertices cover all internal vertices and the terminal hub.
+The remaining hub $h_r$ is reached by an extra arc from a selected
+middle vertex. The selected vertices on each path are separated by
+$q+1$ steps, no last internal vertex is selected, and every extra arc
+from a selected vertex ends at $h_r$. Thus the set is independent and
+has the required size.
+\end{proof}
+
+\newpage
+\section{Consequences for two bounds}
+Spiro's Questions~2.3 and~7.7~\cite[pp.~4, 28]{S} appear as
+Questions~1.1 and~1.4 in~\cite{PST}. The former asks for a bound in terms
+of cycle lengths, the latter for $n/(q+1)+O_q(1)$ under strong connectivity.
+
+\begin{corollary}\label{gap}
+For each fixed even $q\ge2$ and each $0<\alpha<1$, there are arbitrarily
+large strongly connected bipartite digraphs with $g(D)>\alpha n$ and
+\[
+ \kappa_q(D)-n\max_{\ell\in L(D)}
+       \frac{\lceil\ell/(q+1)\rceil}{\ell}\ \ge\ c n
+\]
+for some $c=c(q,\alpha)>0$. The same holds with the subtracted term
+replaced by $n/(q+1)$.
+\end{corollary}
+\begin{proof}
+Set $m=2$ and $s=ar$ for a fixed positive integer $a$. Theorem~\ref{main}
+gives, with $C=4q+3+a(2q+2)$,
+\[
+ n=Cr,\qquad g(D)>a(2q+2)r,\qquad
+ \kappa_q(D)-\frac{n}{q+1}=\frac{r}{q+1}-1.
+\]
+Choose $a$ so large that $a(2q+2)/C>\alpha$.
+Each quotient in the maximum lies between $1/(q+1)$ and
+$1/(q+1)+1/g(D)$. Thus the excess over the cycle-length bound is at
+least $r/(q+1)-1-1/\alpha$, which is at least $n/(2C(q+1))$ for
+all sufficiently large $r$.
+\end{proof}
+
+Already $a=1$ gives $n=(6q+5)r$ and $\kappa_q=6r-1$, violating
+$n/(q+1)+1$ for $r>2(q+1)$. Strong connectivity gives positive indegree
+and an out-branching by choosing one predecessor along a shortest path
+from a fixed root to each other vertex. Thus the same examples answer
+the question after Theorem~1.6. They also answer the bipartite restriction
+of Spiro's Question~7.7 negatively for every even $q\ge4$.
+
+\begin{corollary}\label{density}
+For every fixed even $q\ge2$ there are strongly connected bipartite
+digraphs of directed girth tending to infinity with
+$\kappa_q(D)/n\to 2/(2q+1)$.
+\end{corollary}
+\begin{proof}
+Take $m=s=r$ in Theorem~\ref{main}. Then $g(D)>r(2q+2)$ and
+\[
+ \frac{\kappa_q(D)}{n}=
+ \frac{2r^2+r+1}{(2q+1)r^2+(2q+3)r}.
+\]
+Dividing by $r^2$ gives the limit.
+\end{proof}
+
+Here $1/(q+1)<2/(2q+1)<1/q$. Thus Corollary~\ref{density}
+gives a lower bound on the coefficient in any estimate of the form
+$\kappa_q(D)\le c_q n+O_q(1)$ for strongly connected bipartite digraphs.
+For even $q\ge4$ the upper bound $n/q+1$ in this class
+already follows from Theorem~1.6 of~\cite{PST} at $q-1$, since every
+$(q-1)$-kernel is a $q$-kernel. This leaves the unrestricted
+Question~1.5 of~\cite{PST} outside the argument. Their Question~1.10
+concerns odd radii on unicyclic digraphs and follows from their
+Theorem~1.9 or Huang and Yang~\cite[Theorem~1.8]{HY}.
+
+\newpage
+\section{A smaller example with an out-branching}
+For even $q\ge2$ and $m\ge1$, let $F$ start with a directed cycle
+$c_0,\ldots,c_{q+1},c_0$, an arc $c_0\to h$ and a path
+$h\to w_1\to\cdots\to w_q$. Add $m$ paths
+$h\to x_1\to\cdots\to x_{2q+1}$, each with the extra arc
+$x_{q+1}\to h$. Again internal labels are local, all vertices apart
+from the specified identifications are distinct and there are no other arcs.
+
+\begin{proposition}\label{small}
+The digraph $F$ is source-free and bipartite with an out-branching, and
+\[
+ |V(F)|=2q+3+m(2q+1),\qquad
+ \kappa_q(F)=3+2m=\frac{|V(F)|}{q+1}+1+\frac{m-1}{q+1}.
+\]
+\end{proposition}
+\begin{proof}
+Count the displayed vertices. Each has a predecessor. Removing the arc
+into $c_0$ and the extra arcs gives an out-branching rooted at $c_0$.
+Depth parity gives a bipartition since the removed arcs close even cycles.
+Only the initial cycle can cover itself, and each vertex there covers at
+most $q+1$ cycle vertices. Covering $w_q$ costs one more vertex among
+$h,w_1,\ldots,w_q$. On each long path the same three predecessor sets as
+in Theorem~\ref{main} apply. A single internal choice would force both
+$h$ and $x_{q+1}$, now adjacent. Thus at least $3+2m$ vertices are needed.
+Take $c_0,c_2,w_1$ and, on every long path, $x_1,x_{q+2}$.
+These are pairwise nonadjacent. The first two cover the cycle and $h$,
+and the path choices reach all remaining vertices within $q$ steps.
+Substitution gives the last equality.
+\end{proof}
+
+At $q=4$, $m=2$, number the cycle $0$ through $5$, then $h$ and the
+$w$-vertices $6$ through $10$, then the paths $11$ through $19$ and
+$20$ through $28$. The set $\{0,2,7,11,16,20,25\}$ attains seven,
+whereas $29/5+1=34/5$. In the
+\href{https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Combinatorics/Graph/Domination/PenevEvenQKernelRefutation.lean}{Lean source},
+\texttt{PenevEvenQKernelRefutation.result} negates the universal
+even-$q$ assertion for $q\ge4$ via this graph, its hypotheses and the
+lower bound seven. The matching set and the general results have the
+written proofs above. The accompanying Python program checks finite
+instances of both families.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{HY} Z.~Huang and C.~Yang, \emph{Three results on generalized
+quasikernels in digraphs}, \href{https://arxiv.org/abs/2607.09031v1}{arXiv:2607.09031v1} (2026).
+\bibitem{PST} I.~Penev, M.~Stein and A.~Trujillo-Negrete,
+\emph{Small $q$-kernels in digraphs},
+\href{https://arxiv.org/abs/2608.00825v1}{arXiv:2608.00825v1} (2026).
+\bibitem{S} S.~Spiro, \emph{Generalized quasikernels in digraphs},
+\href{https://arxiv.org/abs/2404.07305v2}{arXiv:2404.07305v2} (2024).
+\bibitem{Z} Z.~Zheng et al., \emph{The problem is the problem:
+towards scalable mathematical discovery},
+\href{https://arxiv.org/abs/2608.16977v1}{arXiv:2608.16977v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
